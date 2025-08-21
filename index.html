@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quest js intermediario</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="info">
+        <h1>FICOU COM DÚVIDA? <BR>NOS MANDE UMA MENSAGEM!</h1>
+            <P>caso tenha ficado com qualquer dúvida <br> basta nos mandar uma mensagem e <br> entraremos em contato em menos de 24h.</P>
+    </div>
+
+    <form class="formulario" onsubmit="handleSubmit(event)">
+        <div class="campos topo">
+            <input class="caixa-menor" type="text" placeholder="Nome completo *">
+            <span class="erro">campo obrigatório</span>
+        </div>
+        <div class="campos">
+            <input class="caixa-menor" type="text" placeholder="Email *">
+            <span class="erro">campo obrigatório</span>
+        </div>
+        <div class="campos telefone">
+            <input class="caixa-menor" type="text" placeholder="Telefone *">
+            <span class="erro">campo obrigatório</span>
+        </div>
+        <div class="campos">
+            <input class="caixa-maior" type="text" placeholder="Mensagem *">
+            <span class="erro">campo obrigatório</span>
+            <p class="aviso" for="">*campos obrigatórios</p>
+        </div>
+        
+        <button class="envio">Enviar</button>
+    </form>
+
+    <script src="./index.js"></script>
+</body>
+</html>
